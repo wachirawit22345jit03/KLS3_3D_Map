@@ -1,0 +1,6 @@
+{
+  "name": "KLS3 3D Campus Map",
+  "description": "Interactive photorealistic 3D architectural campus map for สำนักงานเขตพื้นที่การศึกษาประถมศึกษากาฬสินธุ์ เขต 3 (KLS3).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
